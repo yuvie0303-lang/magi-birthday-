@@ -1,0 +1,466 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --blue: #a9c9dc;
+    --pink: #f2d8d8;
+    --cream: #fff9ed;
+    --brown: #66564e;
+    --lavender: #ded8ed;
+    --yellow: #f5e8bd;
+}
+
+body {
+    background: #f6efe5;
+    color: var(--brown);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 7%;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: #fffaf1;
+}
+
+.cover {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    position: relative;
+    background:
+        radial-gradient(circle at 15% 20%, #f2d8d8 0%, transparent 25%),
+        radial-gradient(circle at 85% 80%, #d9e8ed 0%, transparent 30%),
+        #f8f0e4;
+}
+
+.cover-card {
+    background: var(--cream);
+    width: min(500px, 100%);
+    padding: 65px 30px;
+    text-align: center;
+    border: 1px solid #e7d9c9;
+    box-shadow: 12px 14px 0 #e7d9c9;
+    transform: rotate(-1deg);
+    position: relative;
+}
+
+.small-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a38b7b;
+}
+
+.flower {
+    font-size: 45px;
+    margin: 25px;
+}
+
+.cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 8vw, 65px);
+    color: #688ba2;
+}
+
+.cover h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.cover-note {
+    margin: 25px auto;
+    line-height: 1.8;
+    max-width: 280px;
+    font-size: 13px;
+}
+
+#openBtn {
+    background: #a8c7d9;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+#openBtn:hover {
+    background: #718fa5;
+    transform: translateY(-4px);
+}
+
+.handwriting {
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    color: #ad8b8b;
+    margin-top: 25px;
+}
+
+.cover-sticker {
+    position: absolute;
+    font-size: 45px;
+}
+
+.sticker-one {
+    top: 12%;
+    left: 12%;
+}
+
+.sticker-two {
+    bottom: 12%;
+    right: 12%;
+}
+
+.bottom-caption {
+    position: absolute;
+    bottom: 20px;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.index-section {
+    padding: 90px 20px;
+    text-align: center;
+    background: #e7edf0;
+}
+
+.index-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 20px 0 35px;
+}
+
+.index-grid {
+    max-width: 600px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+.index-grid a {
+    text-decoration: none;
+    color: #66564e;
+    background: #fffaf1;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: left;
+    border-left: 5px solid #b6cbd5;
+    transition: 0.3s;
+}
+
+.index-grid a:hover {
+    transform: translateX(8px);
+    background: #f5e8dd;
+}
+
+.letter-section {
+    padding: 90px 15px;
+    background: #f3e6df;
+}
+
+.paper {
+    max-width: 850px;
+    margin: auto;
+    padding: 65px clamp(20px, 7vw, 75px);
+    background:
+        linear-gradient(#fffdf6 1px, transparent 1px);
+    background-size: 100% 34px;
+    background-color: #fffdf6;
+    box-shadow: 0 15px 45px #bba99c55;
+    position: relative;
+    border: 1px solid #eadfd2;
+}
+
+.tape {
+    position: absolute;
+    width: 110px;
+    height: 30px;
+    background: #e7d4b9aa;
+    top: -13px;
+    left: 43%;
+    transform: rotate(-3deg);
+}
+
+.paper-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #ae9180;
+    margin-bottom: 35px;
+}
+
+.paper h2 {
+    font-family: 'Playfair Display', serif;
+    color: #7696a9;
+    font-size: clamp(35px, 7vw, 52px);
+    line-height: 1.3;
+    margin-bottom: 35px;
+}
+
+.letter-content {
+    line-height: 2;
+    font-size: 14px;
+    color: #65574f;
+}
+
+.letter-content p {
+    margin-bottom: 24px;
+}
+
+.letter-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #9b7880;
+    margin: 35px 0 25px;
+    line-height: 1.6;
+}
+
+.poem-card {
+    background: #eaf0ef;
+    padding: 25px;
+    text-align: center;
+    margin: 35px 0;
+    border: 1px dashed #9bb5b9;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.poem-card p {
+    margin: 5px;
+}
+
+.paper-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px dashed #cdbfb0;
+    font-size: 11px;
+    color: #a58d7e;
+}
+
+.friendship-section {
+    padding: 90px 20px;
+    display: flex;
+    justify-content: center;
+    background: #e7edf0;
+}
+
+.memory-card,
+.friendship-card {
+    width: min(550px, 100%);
+    padding: 60px 30px;
+    text-align: center;
+    background: #fff9ed;
+    box-shadow: 8px 10px 0 #d3dce0;
+    transform: rotate(1deg);
+}
+
+.big-flower {
+    font-size: 55px;
+    margin: 25px;
+}
+
+.memory-card h2,
+.friendship-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 43px);
+    color: #718fa5;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.memory-card p {
+    max-width: 370px;
+    margin: auto;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.doodle {
+    margin-top: 30px;
+    font-size: 30px;
+    color: #c89b9b;
+}
+
+.decoration-line {
+    margin-top: 35px;
+    font-size: 25px;
+}
+
+.final-section {
+    padding: 100px 20px;
+    background: #f1dfdf;
+    display: flex;
+    justify-content: center;
+}
+
+.final-card {
+    background: #fffaf1;
+    padding: 65px 35px;
+    width: min(500px, 100%);
+    text-align: center;
+    border: 1px solid #ead4d4;
+}
+
+.final-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #a27e86;
+    margin: 25px 0;
+}
+
+.final-card p {
+    line-height: 2;
+}
+
+.ending {
+    padding: 100px 20px;
+    background: #dce8e9;
+    text-align: center;
+}
+
+.ending-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 65px 25px;
+    background: #fffaf1;
+    box-shadow: 10px 10px 0 #c5d6d6;
+}
+
+.ending-card > span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.ending h1 {
+    font-family: 'Playfair Display', serif;
+    color: #718fa5;
+    font-size: clamp(40px, 8vw, 65px);
+    margin: 30px 0;
+}
+
+.ending p {
+    line-height: 2;
+}
+
+.ending-decoration {
+    font-size: 25px;
+    margin: 30px;
+}
+
+.ending h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 35px;
+    color: #b18a91;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    background: #fffaf1;
+}
+
+.floating-decor span {
+    position: fixed;
+    z-index: 5;
+    pointer-events: none;
+    opacity: 0.5;
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-decor span:nth-child(1) {
+    top: 25%;
+    left: 3%;
+}
+
+.floating-decor span:nth-child(2) {
+    top: 55%;
+    right: 3%;
+}
+
+.floating-decor span:nth-child(3) {
+    top: 75%;
+    left: 5%;
+}
+
+.floating-decor span:nth-child(4) {
+    top: 15%;
+    right: 5%;
+}
+
+.floating-decor span:nth-child(5) {
+    top: 85%;
+    right: 8%;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+
+    50% {
+        transform: translateY(-18px) rotate(15deg);
+    }
+}
+
+@media(max-width:600px) {
+
+    .top-bar {
+        font-size: 8px;
+        padding: 15px;
+    }
+
+    .cover {
+        min-height: 85vh;
+    }
+
+    .cover-card {
+        padding: 55px 20px;
+    }
+
+    .letter-section {
+        padding: 65px 10px;
+    }
+
+    .paper {
+        padding: 50px 20px;
+    }
+
+    .letter-content {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .index-section h2 {
+        font-size: 32px;
+    }
+
+    .friendship-section,
+    .final-section {
+        padding: 65px 15px;
+    }
+
+    .memory-card,
+    .friendship-card {
+        padding: 45px 20px;
+    }
+
+}
